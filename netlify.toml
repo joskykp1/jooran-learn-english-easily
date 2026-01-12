@@ -1,0 +1,9 @@
+[build]
+  base = "jooran--learn-english-easily-main"
+  command = "npx expo export -p web"
+  publish = "jooran--learn-english-easily-main/dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

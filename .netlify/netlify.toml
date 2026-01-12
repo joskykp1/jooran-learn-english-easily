@@ -1,0 +1,40 @@
+redirectsOrigin = "config"
+plugins = []
+headers = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "C:\\Users\\Priva\\OneDrive\\Desktop\\app\\jooran--learn-english-easily-main (1)\\jooran--learn-english-easily-main\\dist"
+publishOrigin = "config"
+commandOrigin = "config"
+command = "npx expo export -p web"
+base = "C:\\Users\\Priva\\OneDrive\\Desktop\\app\\jooran--learn-english-easily-main (1)\\jooran--learn-english-easily-main"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
